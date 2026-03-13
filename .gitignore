@@ -1,0 +1,7 @@
+.env
+.env.*
+__pycache__/
+*.py[cod]
+sent_cache.json
+*.log
+.DS_Store
